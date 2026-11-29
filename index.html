@@ -597,7 +597,143 @@
       </div>
 
       <div class="space-y-12">
-        
+
+        <!-- FEATURED FLAGSHIP PROJECT: CloudOps GitOps Platform -->
+        <div class="featured-project-card glass-panel rounded-3xl border border-emerald-500/40 p-8 lg:p-10 relative overflow-hidden group">
+          <div class="absolute top-0 right-0 px-6 py-2 bg-gradient-to-l from-emerald-400 to-cyan-500 text-black font-mono font-bold text-xs rounded-bl-2xl uppercase tracking-wider flex items-center gap-2">
+            <i class="fa-solid fa-rocket text-xs"></i>
+            <span>Flagship DevOps Platform</span>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+
+            <!-- Left Project Specs -->
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono rounded-full font-bold">
+                  <i class="fa-solid fa-dharmachakra mr-1"></i> AWS EKS &amp; GitOps Live
+                </span>
+                <span class="px-3 py-1 bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono rounded-full">
+                  Zero-Static-Key OIDC • 34.84s MTTR
+                </span>
+              </div>
+
+              <h3 class="text-2xl sm:text-4xl font-extrabold font-outfit text-white">
+                CloudOps – GitOps Deployment Platform on AWS
+              </h3>
+
+              <p class="text-slate-300 text-sm sm:text-base font-inter leading-relaxed">
+                End-to-end DevSecOps &amp; GitOps platform separating application CI from Kubernetes deployment state. Features SHA-pinned GitHub Actions with keyless IAM OIDC to Amazon ECR, Terraform remote S3 native state locking, ArgoCD reconciliation on AWS EKS &amp; Kind, Prometheus/Grafana observability, and FinOps-gated teardown to $0.00/hr.
+              </p>
+
+              <!-- Architecture Highlights Checklist -->
+              <div class="grid sm:grid-cols-2 gap-2 text-xs font-mono text-slate-300 pt-1">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-emerald-400"></i>
+                  <span>Keyless GitHub OIDC → Amazon ECR</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-emerald-400"></i>
+                  <span>Terraform v1.17 + S3 Native Lock</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-emerald-400"></i>
+                  <span>ArgoCD GitOps + 0 Trivy CVEs</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-emerald-400"></i>
+                  <span>Prometheus, Grafana &amp; CloudWatch</span>
+                </div>
+              </div>
+
+              <!-- Tech Tag Badges -->
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="tech-tag">AWS EKS</span>
+                <span class="tech-tag">Terraform</span>
+                <span class="tech-tag">ArgoCD</span>
+                <span class="tech-tag">Helm</span>
+                <span class="tech-tag">GitHub OIDC</span>
+                <span class="tech-tag">Amazon ECR</span>
+                <span class="tech-tag">Trivy / Gitleaks</span>
+                <span class="tech-tag">Prometheus &amp; Grafana</span>
+              </div>
+
+              <!-- Project Links -->
+              <div class="flex flex-wrap items-center gap-3 pt-4">
+                <a href="https://github.com/hitachi600/cloudops-platform" target="_blank" rel="noopener" class="btn-primary">
+                  <i class="fa-brands fa-github text-lg"></i>
+                  <span>Platform Repo</span>
+                </a>
+                <a href="https://github.com/hitachi600/cloudops-app" target="_blank" rel="noopener" class="btn-glass">
+                  <i class="fa-solid fa-code text-emerald-400"></i>
+                  <span>App CI Repo</span>
+                </a>
+                <a href="https://github.com/hitachi600/cloudops-gitops" target="_blank" rel="noopener" class="btn-glass">
+                  <i class="fa-solid fa-code-branch text-cyan-400"></i>
+                  <span>GitOps Repo</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Visual GitOps Architecture Preview -->
+            <div class="lg:col-span-5">
+              <div class="architecture-visual-box glass-card p-6 rounded-2xl border border-white/10 space-y-4">
+                <div class="text-xs font-mono text-slate-400 flex items-center justify-between border-b border-white/10 pb-3">
+                  <span class="flex items-center gap-2 text-white font-bold">
+                    <i class="fa-solid fa-cubes text-emerald-400"></i> GitOps Pipeline Topology
+                  </span>
+                  <span class="text-emerald-400 font-bold">VERIFIED</span>
+                </div>
+
+                <!-- Step 1: CI & Security -->
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-white/5">
+                  <div class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-shield-halved"></i>
+                  </div>
+                  <div class="text-xs">
+                    <div class="text-white font-semibold">GitHub Actions + OIDC → ECR</div>
+                    <div class="text-2xs text-slate-400">Pytest • Gitleaks • Trivy (0 CVEs) • sha-tag</div>
+                  </div>
+                </div>
+
+                <!-- Down Connector -->
+                <div class="text-center text-slate-400 text-xs my-0">
+                  <i class="fa-solid fa-arrow-down text-emerald-400 animate-bounce"></i>
+                </div>
+
+                <!-- Step 2: ArgoCD + Terraform + EKS -->
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/70 border border-white/5">
+                  <div class="w-7 h-7 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-dharmachakra"></i>
+                  </div>
+                  <div class="text-xs">
+                    <div class="text-white font-semibold">ArgoCD + Helm on AWS EKS / Kind</div>
+                    <div class="text-2xs text-slate-400">Terraform VPC/EKS • Auto-Sync • Self-Heal</div>
+                  </div>
+                </div>
+
+                <!-- Down Connector -->
+                <div class="text-center text-slate-400 text-xs my-0">
+                  <i class="fa-solid fa-arrow-down text-cyan-400 animate-bounce"></i>
+                </div>
+
+                <!-- Step 3: Observability & Recovery -->
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/90 border border-purple-500/40">
+                  <div class="w-7 h-7 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-chart-line"></i>
+                  </div>
+                  <div class="text-xs">
+                    <div class="text-white font-semibold">Prometheus, Grafana &amp; CloudWatch</div>
+                    <div class="text-2xs text-slate-400">Custom Metrics • 34.84s GitOps Rollback</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
         <!-- FEATURED STAR PROJECT: AWS Cloud Storage System -->
         <div class="featured-project-card glass-panel rounded-3xl border border-cyan-500/40 p-8 lg:p-10 relative overflow-hidden group">
           <div class="absolute top-0 right-0 px-6 py-2 bg-gradient-to-l from-cyan-500 to-purple-600 text-black font-mono font-bold text-xs rounded-bl-2xl uppercase tracking-wider flex items-center gap-2">
@@ -913,6 +1049,22 @@
       </div>
 
       <div class="space-y-8 relative before:absolute before:inset-0 before:left-1/2 before:-translate-x-1/2 before:w-0.5 before:bg-gradient-to-b before:from-cyan-500 before:via-purple-500 before:to-transparent hidden sm:block">
+        <!-- Milestone 0 -->
+        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-emerald-400 bg-slate-900 text-emerald-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+            <i class="fa-solid fa-dharmachakra text-sm"></i>
+          </div>
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-2xl border border-white/10">
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="text-white font-bold font-outfit text-lg">CloudOps – AWS EKS &amp; GitOps Platform</h4>
+              <span class="text-xs font-mono text-emerald-400 font-bold">2026</span>
+            </div>
+            <p class="text-slate-300 text-xs sm:text-sm font-inter">
+              Architected end-to-end GitOps platform with Terraform (S3 native locking), keyless GitHub Actions OIDC to Amazon ECR, Trivy/Gitleaks gates, ArgoCD on AWS EKS &amp; Kind, Prometheus/Grafana monitoring, and 34.84s failure rollback.
+            </p>
+          </div>
+        </div>
+
         <!-- Milestone 1 -->
         <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
           <div class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-cyan-400 bg-slate-900 text-cyan-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
@@ -1183,10 +1335,10 @@
         <div>
           <h4 class="text-xs font-mono text-cyan-400 uppercase tracking-wider font-bold mb-2">Technical Skills & Pillars</h4>
           <div class="grid sm:grid-cols-2 gap-2 text-xs font-mono">
-            <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-amber-300 font-bold">AWS:</span> S3, IAM, EC2, VPC, Boto3 SDK, SSE-S3</div>
+            <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-amber-300 font-bold">AWS:</span> EKS, ECR, S3, IAM OIDC, VPC, CloudWatch</div>
             <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-yellow-300 font-bold">Linux:</span> Ubuntu, Bash Scripting, Systemd, SSH</div>
             <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-emerald-300 font-bold">Networking:</span> CCNA, TCP/IP, Subnetting, Routing</div>
-            <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-purple-300 font-bold">DevOps:</span> Docker, Docker Compose, Git, CI/CD</div>
+            <div class="p-2.5 rounded-lg bg-slate-900/80 border border-white/5"><span class="text-purple-300 font-bold">DevOps:</span> Terraform, ArgoCD, Helm, Docker, GitHub CI</div>
           </div>
         </div>
 
@@ -1194,6 +1346,13 @@
         <div>
           <h4 class="text-xs font-mono text-cyan-400 uppercase tracking-wider font-bold mb-2">Flagship Projects</h4>
           <div class="space-y-3 text-xs">
+            <div class="p-3 rounded-xl bg-slate-900/80 border border-white/5">
+              <div class="flex justify-between font-bold text-white mb-1">
+                <span>CloudOps – GitOps Deployment Platform on AWS</span>
+                <span class="text-emerald-400 font-mono">EKS / Terraform / ArgoCD</span>
+              </div>
+              <p class="text-slate-400 leading-relaxed">Built separated App CI &amp; GitOps platform with keyless GitHub OIDC → Amazon ECR, Trivy/Gitleaks gates, Terraform S3 locking, ArgoCD on EKS &amp; Kind, Prometheus/Grafana, and 34.84s MTTR rollback.</p>
+            </div>
             <div class="p-3 rounded-xl bg-slate-900/80 border border-white/5">
               <div class="flex justify-between font-bold text-white mb-1">
                 <span>AWS Cloud Storage Management System</span>

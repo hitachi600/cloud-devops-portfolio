@@ -22,11 +22,11 @@ const COMMANDS = {
 
   skills: () => `
 <span class="text-cyan-400 font-bold">5 CORE ENGINEERING PILLARS (2026):</span>
-  1. [AWS Cloud]        Amazon S3, IAM Least-Privilege, EC2, VPC, Boto3 SDK, SSE-S3
-  2. [Linux & SysAdmin] Ubuntu/RHEL, Bash Scripting, Systemd, Cron, SSH, Permissions
-  3. [DevOps & CI/CD]   Docker, Docker Compose, Git, GitHub Actions, Pytest Automation
-  4. [CCNA Networking]  TCP/IP, IPv4/IPv6 VLSM Subnetting, Routing (OSPF), VLANs, NAT, DNS
-  5. [Python Backend]   Python 3.10+, Flask 3.0, FastAPI, RESTful APIs, SQLAlchemy ORM
+  1. [AWS Cloud]        Amazon EKS, ECR, VPC, S3, IAM OIDC, CloudWatch, Boto3 SDK
+  2. [IaC & GitOps]     Terraform (S3 Native Lock), ArgoCD, Helm, Kubernetes (EKS &amp; Kind)
+  3. [DevSecOps CI/CD]  GitHub Actions (SHA-Pinned), Docker, Trivy, Gitleaks, Pytest
+  4. [Observability]    Prometheus, Grafana Dashboards, Alertmanager, CloudWatch Logs
+  5. [Networking/Linux] Ubuntu/WSL2, Bash, TCP/IP, Subnetting, NAT, Security Groups
 `,
 
   linux: () => `
@@ -67,14 +67,18 @@ const COMMANDS = {
 
   projects: () => `
 <span class="text-cyan-400 font-bold">FEATURED GITHUB REPOSITORIES (hitachi600):</span>
-  1. <span class="text-white font-bold">AWS Cloud Storage Management System</span> [AWS S3 + Boto3 + Flask + Docker]
+  1. <span class="text-white font-bold">CloudOps – GitOps Deployment Platform on AWS</span> [Terraform + EKS + ArgoCD + OIDC + ECR + Prometheus]
+     Platform: <a href="https://github.com/hitachi600/cloudops-platform" target="_blank" class="text-emerald-400 underline">github.com/hitachi600/cloudops-platform</a>
+     App CI:   <a href="https://github.com/hitachi600/cloudops-app" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/cloudops-app</a>
+     GitOps:   <a href="https://github.com/hitachi600/cloudops-gitops" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/cloudops-gitops</a>
+  2. <span class="text-white font-bold">AWS Cloud Storage Management System</span> [AWS S3 + Boto3 + Flask + Docker]
      Repo: <a href="https://github.com/hitachi600/cloud-storage-management-system" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/cloud-storage-management-system</a>
-  2. <span class="text-white font-bold">Smart Expense Tracker</span> [Python + Full-Stack Financial Analytics]
+  3. <span class="text-white font-bold">Smart Expense Tracker</span> [Python + Full-Stack Financial Analytics]
      Repo: <a href="https://github.com/hitachi600/smart-expense-tracker" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/smart-expense-tracker</a>
-  3. <span class="text-white font-bold">Rapid Rescue Emergency System</span> [Next.js + Live GPS Dispatch]
+  4. <span class="text-white font-bold">Rapid Rescue Emergency System</span> [Next.js + Live GPS Dispatch]
      Live App: <a href="https://rapid-rescue-beta.vercel.app/" target="_blank" class="text-emerald-400 underline">rapid-rescue-beta.vercel.app</a>
      Repo: <a href="https://github.com/hitachi600/Rapid-rescue_Ambulance" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/Rapid-rescue_Ambulance</a>
-  4. <span class="text-white font-bold">Doctor Appointment System</span> [Healthcare Scheduling Platform]
+  5. <span class="text-white font-bold">Doctor Appointment System</span> [Healthcare Scheduling Platform]
      Live App: <a href="https://doctors-appointment-beta.vercel.app/" target="_blank" class="text-emerald-400 underline">doctors-appointment-beta.vercel.app</a>
      Repo: <a href="https://github.com/hitachi600/doctors-appointment" target="_blank" class="text-cyan-400 underline">github.com/hitachi600/doctors-appointment</a>
 `,
