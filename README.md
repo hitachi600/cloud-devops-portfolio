@@ -2,6 +2,11 @@
 
 Modern 6-page responsive engineering portfolio built with **React.js + Vite + Tailwind CSS**, **React Router**, and **Lucide React**.
 
+## Live Demo URLs (GitHub Pages)
+- **Portfolio Live Site**: https://hitachi600.github.io/cloud-devops-portfolio/
+- **CloudOps GitOps Live Demo**: https://hitachi600.github.io/cloud-devops-portfolio/#/demo/cloudops
+- **AWS Cloud Storage Live Demo**: https://hitachi600.github.io/cloud-devops-portfolio/#/demo/cloud-storage
+
 ## Portfolio Modules
 1. **Home (`/`)** — Iron Man aesthetic (obsidian, crimson, gold) with an interactive Arc-Reactor diagnostic HUD and region latency probe.
 2. **About (`/about`)** — Captain America aesthetic (navy, cobalt, titanium) with a 5-layer systems explorer, filterable timeline, and tabbed ATS resume briefing.
