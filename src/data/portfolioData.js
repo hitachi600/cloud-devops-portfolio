@@ -160,6 +160,14 @@ export const PROGRESSION_STEPS = [
 
 export const MILESTONES = [
   {
+    period: 'Dec 2026',
+    title: 'CloudWatchdog — Website & API Reliability SaaS',
+    org: 'Serverless AWS (ap-south-1) & FinOps Project',
+    description:
+      'Designed, built, and deployed a multi-tenant website, REST API, and SSL monitoring SaaS on AWS Lambda (arm64), API Gateway HTTP API, Cognito, DynamoDB (single-table + TTL), EventBridge, Amazon SES, S3, and Terraform within a strict $20/mo AWS Budget ceiling.',
+    tags: ['AWS Lambda', 'Cognito', 'DynamoDB', 'Terraform', 'FastAPI', 'React'],
+  },
+  {
     period: 'Oct 2026 – Present',
     title: 'CloudOps – Security-First GitOps Platform',
     org: 'Flagship DevOps Architecture',
@@ -287,6 +295,30 @@ export const SKILLS_DATA = [
 ]
 
 export const PROJECTS_DATA = [
+  {
+    id: 'cloudwatchdog',
+    badge: 'Live Serverless SaaS',
+    category: 'aws',
+    title: 'CloudWatchdog – Website & API Reliability Monitoring SaaS',
+    tagline: 'Multi-tenant uptime, SSL, & incident platform on AWS (ap-south-1)',
+    description:
+      'Production-style serverless SaaS helping startups and small businesses monitor websites, GET/POST REST APIs, and TLS certificates every 5 minutes. Features SSRF DNS/IP blocking, Fernet-encrypted API headers via SSM Parameter Store, state-transition Amazon SES alerts, public/private status pages, PDF reliability reports, Terraform IaC, and a strict $20/mo AWS Budget guardrail.',
+    tech: ['AWS Lambda (arm64)', 'API Gateway', 'Cognito', 'DynamoDB TTL', 'EventBridge', 'Amazon SES', 'Terraform', 'FastAPI & React'],
+    highlights: [
+      'Pre-connection DNS/IP SSRF guard & redirect blocking',
+      'Fernet-encrypted API headers via SSM Parameter Store',
+      'Deduplicated DOWN/RECOVERY & SSL alerts via Amazon SES',
+      'Modular Terraform + OIDC CI/CD + 26 Pytest/Moto tests',
+    ],
+    topology: [
+      { stage: 'Edge & Auth', detail: 'API Gateway HTTP API (HTTPS) + Cognito JWT Authorizer' },
+      { stage: 'Serverless Engine', detail: 'FastAPI Mangum Lambda + 5-min EventBridge Async Monitor (arm64)' },
+      { stage: 'Data & Alerts', detail: 'DynamoDB Single-Table (TTL) + S3 Reports + SES + $20 AWS Budget' },
+    ],
+    liveUrl: 'https://o2kqlftk45.execute-api.ap-south-1.amazonaws.com',
+    repoUrl: 'https://github.com/hitachi600/cloudwatchdog',
+    extraLinks: [],
+  },
   {
     id: 'enterpriseiq',
     badge: 'Flagship Serverless & AI',
